@@ -1,0 +1,4 @@
+interface:
+  display_name: "Dashboard alerts and review loop"
+  short_description: "Dashboard alerts and review loop | Marketing dashboard"
+  default_prompt: "Use $marketing-dashboard-alert-rules-dashboard to build or review my marketing dashboard from approved aggregate data."

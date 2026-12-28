@@ -1,0 +1,4 @@
+interface:
+  display_name: "Executive performance dashboard"
+  short_description: "Executive performance dashboard | Marketing dashboard"
+  default_prompt: "Use $marketing-dashboard-executive-dashboard to build or review my marketing dashboard from approved aggregate data."

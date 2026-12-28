@@ -1,0 +1,4 @@
+interface:
+  display_name: "Agency and client dashboard"
+  short_description: "Agency and client dashboard | Marketing dashboard"
+  default_prompt: "Use $marketing-dashboard-agency-client-dashboard to build or review my marketing dashboard from approved aggregate data."

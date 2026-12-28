@@ -1,0 +1,4 @@
+interface:
+  display_name: "Paid media dashboard design"
+  short_description: "Paid media dashboard design | Marketing dashboard"
+  default_prompt: "Use $marketing-dashboard-paid-media-dashboard to build or review my marketing dashboard from approved aggregate data."

@@ -1,0 +1,32 @@
+{
+  "name": "marketing-dashboards-skills",
+  "displayName": "Marketing Dashboards - Automations.app",
+  "version": "1.0.0",
+  "description": "Build decision-ready marketing dashboards with 18 AI skills for KPI scorecards, executive views, cross-channel analytics, SEO, paid media, funnels, cohorts, revenue, ecommerce, lifecycle, pacing, accessible charts, data quality and alerts.",
+  "author": {
+    "name": "Automations.app",
+    "url": "https://automations.app/"
+  },
+  "homepage": "https://automations.app/",
+  "supportUrl": "https://automations.app/help-center/",
+  "repository": "https://github.com/email-marketing-skills-hub/marketing-dashboards-skills",
+  "icon": "./.claude-plugin/icon.png",
+  "license": "MIT",
+  "keywords": [
+    "marketing dashboards",
+    "KPI scorecards",
+    "executive dashboards",
+    "marketing analytics",
+    "dashboard design",
+    "cross-channel analytics",
+    "SEO dashboard",
+    "paid media dashboard",
+    "funnel analytics",
+    "retention cohorts",
+    "marketing attribution",
+    "ecommerce analytics",
+    "budget pacing",
+    "data visualization",
+    "Automations.app"
+  ]
+}

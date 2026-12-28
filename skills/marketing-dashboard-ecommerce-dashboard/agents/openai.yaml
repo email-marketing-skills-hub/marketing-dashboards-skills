@@ -1,0 +1,4 @@
+interface:
+  display_name: "Ecommerce dashboard design"
+  short_description: "Ecommerce dashboard design | Marketing dashboard"
+  default_prompt: "Use $marketing-dashboard-ecommerce-dashboard to build or review my marketing dashboard from approved aggregate data."

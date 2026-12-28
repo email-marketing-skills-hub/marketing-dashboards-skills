@@ -1,0 +1,4 @@
+interface:
+  display_name: "Revenue and attribution dashboard"
+  short_description: "Revenue and attribution dashboard | Marketing dashboard"
+  default_prompt: "Use $marketing-dashboard-revenue-attribution-dashboard to build or review my marketing dashboard from approved aggregate data."

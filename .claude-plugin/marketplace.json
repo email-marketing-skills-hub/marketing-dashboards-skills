@@ -1,0 +1,14 @@
+{
+  "name": "automations-marketing-dashboard-tools",
+  "description": "Marketing Dashboards - Automations.app",
+  "owner": {
+    "name": "Automations.app"
+  },
+  "plugins": [
+    {
+      "name": "marketing-dashboards-skills",
+      "source": ".",
+      "description": "Build decision-ready marketing dashboards with 18 AI skills for KPI scorecards, executive views, cross-channel analytics, SEO, paid media, funnels, cohorts, revenue, ecommerce, lifecycle, pacing, accessible charts, data quality and alerts."
+    }
+  ]
+}

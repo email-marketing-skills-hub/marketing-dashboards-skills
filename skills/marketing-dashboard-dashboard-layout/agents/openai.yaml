@@ -1,0 +1,4 @@
+interface:
+  display_name: "Dashboard layout and interaction design"
+  short_description: "Dashboard layout and interaction design | Marketing dashboard"
+  default_prompt: "Use $marketing-dashboard-dashboard-layout to build or review my marketing dashboard from approved aggregate data."

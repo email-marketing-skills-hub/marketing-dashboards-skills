@@ -1,0 +1,4 @@
+interface:
+  display_name: "Data source and dashboard quality"
+  short_description: "Data source and dashboard quality | Marketing dashboard"
+  default_prompt: "Use $marketing-dashboard-dashboard-data-quality to build or review my marketing dashboard from approved aggregate data."

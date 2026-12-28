@@ -1,0 +1,4 @@
+interface:
+  display_name: "Accessible chart and visualization design"
+  short_description: "Accessible chart and visualization design | Marketing dashboard"
+  default_prompt: "Use $marketing-dashboard-accessible-chart-design to build or review my marketing dashboard from approved aggregate data."

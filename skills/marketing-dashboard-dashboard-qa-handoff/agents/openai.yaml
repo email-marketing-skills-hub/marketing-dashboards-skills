@@ -1,0 +1,4 @@
+interface:
+  display_name: "Dashboard acceptance and handoff"
+  short_description: "Dashboard acceptance and handoff | Marketing dashboard"
+  default_prompt: "Use $marketing-dashboard-dashboard-qa-handoff to build or review my marketing dashboard from approved aggregate data."

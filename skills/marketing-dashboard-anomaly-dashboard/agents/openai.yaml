@@ -1,0 +1,4 @@
+interface:
+  display_name: "Anomaly monitoring dashboard"
+  short_description: "Anomaly monitoring dashboard | Marketing dashboard"
+  default_prompt: "Use $marketing-dashboard-anomaly-dashboard to build or review my marketing dashboard from approved aggregate data."

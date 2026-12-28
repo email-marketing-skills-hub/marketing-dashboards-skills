@@ -1,0 +1,4 @@
+interface:
+  display_name: "Budget pacing dashboard"
+  short_description: "Budget pacing dashboard | Marketing dashboard"
+  default_prompt: "Use $marketing-dashboard-budget-pacing-dashboard to build or review my marketing dashboard from approved aggregate data."

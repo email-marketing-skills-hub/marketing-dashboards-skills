@@ -1,0 +1,4 @@
+interface:
+  display_name: "Email and lifecycle dashboard"
+  short_description: "Email and lifecycle dashboard | Marketing dashboard"
+  default_prompt: "Use $marketing-dashboard-lifecycle-dashboard to build or review my marketing dashboard from approved aggregate data."

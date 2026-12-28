@@ -1,0 +1,4 @@
+interface:
+  display_name: "SEO dashboard design"
+  short_description: "SEO dashboard design | Marketing dashboard"
+  default_prompt: "Use $marketing-dashboard-seo-dashboard to build or review my marketing dashboard from approved aggregate data."

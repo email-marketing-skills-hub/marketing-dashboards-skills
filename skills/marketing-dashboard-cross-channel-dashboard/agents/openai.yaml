@@ -1,0 +1,4 @@
+interface:
+  display_name: "Cross-channel dashboard"
+  short_description: "Cross-channel dashboard | Marketing dashboard"
+  default_prompt: "Use $marketing-dashboard-cross-channel-dashboard to build or review my marketing dashboard from approved aggregate data."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Funnel dashboard design"
+  short_description: "Funnel dashboard design | Marketing dashboard"
+  default_prompt: "Use $marketing-dashboard-funnel-dashboard to build or review my marketing dashboard from approved aggregate data."

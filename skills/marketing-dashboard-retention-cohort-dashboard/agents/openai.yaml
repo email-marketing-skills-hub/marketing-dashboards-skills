@@ -1,0 +1,4 @@
+interface:
+  display_name: "Retention and cohort dashboard"
+  short_description: "Retention and cohort dashboard | Marketing dashboard"
+  default_prompt: "Use $marketing-dashboard-retention-cohort-dashboard to build or review my marketing dashboard from approved aggregate data."

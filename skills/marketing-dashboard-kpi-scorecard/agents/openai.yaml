@@ -1,0 +1,4 @@
+interface:
+  display_name: "KPI scorecard design"
+  short_description: "KPI scorecard design | Marketing dashboard"
+  default_prompt: "Use $marketing-dashboard-kpi-scorecard to build or review my marketing dashboard from approved aggregate data."
